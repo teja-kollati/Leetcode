@@ -27,6 +27,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/teja-kollati/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1381-design-a-stack-with-increment-operation](https://github.com/teja-kollati/Leetcode/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/teja-kollati/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/teja-kollati/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/teja-kollati/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -49,6 +50,7 @@
 | [0804-unique-morse-code-words](https://github.com/teja-kollati/Leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/teja-kollati/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1399-count-largest-group](https://github.com/teja-kollati/Leetcode/tree/main/1399-count-largest-group/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3668-restore-finishing-order](https://github.com/teja-kollati/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/teja-kollati/Leetcode/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
 | [3945-digit-frequency-score](https://github.com/teja-kollati/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
@@ -77,6 +79,7 @@
 | [0383-ransom-note](https://github.com/teja-kollati/Leetcode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/teja-kollati/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1399-count-largest-group](https://github.com/teja-kollati/Leetcode/tree/main/1399-count-largest-group/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -112,6 +115,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/teja-kollati/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/teja-kollati/Leetcode/tree/main/0804-unique-morse-code-words/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/teja-kollati/Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/teja-kollati/Leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/teja-kollati/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/teja-kollati/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
@@ -145,6 +149,7 @@
 | ------- | ------- |
 | [0268-missing-number](https://github.com/teja-kollati/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/teja-kollati/Leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
