@@ -120,6 +120,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/teja-kollati/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/teja-kollati/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/teja-kollati/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/teja-kollati/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/teja-kollati/Leetcode/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -162,6 +163,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/teja-kollati/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/teja-kollati/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/teja-kollati/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -195,6 +197,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/teja-kollati/Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/teja-kollati/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/teja-kollati/Leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/teja-kollati/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
