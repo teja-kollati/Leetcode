@@ -8,15 +8,15 @@ var findContentChildren = function(g, s) {
     s.sort((a,b) => a - b);
 
     let j = 0;
-    let contentChildrens = 0;
+    let satisfiedChilds = 0;
     
     for(let i = 0; i < g.length; i++){
-        while(s[j] < g[i])  j++; 
+        while(j < s.length && s[j] < g[i])  j++; 
         if(g[i] <= s[j] && j < s.length){
-            contentChildrens++;
+            satisfiedChilds++;
             j++;
         }
     }
 
-    return contentChildrens;
+    return satisfiedChilds;
 };
