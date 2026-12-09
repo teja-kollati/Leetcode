@@ -3,17 +3,17 @@
  * @return {number[]}
  */
 var findDisappearedNumbers = function(nums) {
-    let numbers = new Array(nums.length + 1).fill(1);
-
-    for(let num of nums){
-        numbers[num] = 0;
+    for (let i = 0; i < nums.length; i++) {
+        const index = Math.abs(nums[i]) - 1;
+        if (nums[index] > 0) {
+            nums[index] = -nums[index];
+        }
     }
 
-    let result = [];
-
-    for(let i = 0; i < numbers.length; i++){
-        if(numbers[i] && i){
-            result.push(i)
+    const result = [];
+    for (let i = 0; i < nums.length; i++) {
+        if (nums[i] > 0) {
+            result.push(i + 1);
         }
     }
     return result;
