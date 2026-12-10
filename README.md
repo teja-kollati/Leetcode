@@ -33,6 +33,7 @@
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/teja-kollati/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/teja-kollati/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2256-minimum-average-difference](https://github.com/teja-kollati/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3668-restore-finishing-order](https://github.com/teja-kollati/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/teja-kollati/Leetcode/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
@@ -55,6 +56,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/teja-kollati/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1399-count-largest-group](https://github.com/teja-kollati/Leetcode/tree/main/1399-count-largest-group/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/teja-kollati/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3668-restore-finishing-order](https://github.com/teja-kollati/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/teja-kollati/Leetcode/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
 | [3945-digit-frequency-score](https://github.com/teja-kollati/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
@@ -169,6 +171,7 @@
 | ------- | ------- |
 | [1920-build-array-from-permutation](https://github.com/teja-kollati/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2181-merge-nodes-in-between-zeros](https://github.com/teja-kollati/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/teja-kollati/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/teja-kollati/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/teja-kollati/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
