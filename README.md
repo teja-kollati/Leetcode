@@ -106,6 +106,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/teja-kollati/Leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1399-count-largest-group](https://github.com/teja-kollati/Leetcode/tree/main/1399-count-largest-group/) | Easy |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/teja-kollati/Leetcode/tree/main/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/teja-kollati/Leetcode/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/teja-kollati/Leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 | [3945-digit-frequency-score](https://github.com/teja-kollati/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## String
@@ -126,6 +127,7 @@
 | [1859-sorting-the-sentence](https://github.com/teja-kollati/Leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/teja-kollati/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/teja-kollati/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/teja-kollati/Leetcode/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/teja-kollati/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/teja-kollati/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/teja-kollati/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -260,4 +262,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/teja-kollati/Leetcode/tree/main/0455-assign-cookies/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/teja-kollati/Leetcode/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 <!---LeetCode Topics End-->
