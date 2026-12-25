@@ -2,7 +2,12 @@
  * @param {number[]} nums
  */
 var NumArray = function(nums) {
-    this.nums = nums;
+    this.prefixSumArray = new Array(nums.length + 1).fill(0);
+
+    for(let i = 0; i < nums.length; i++){
+        this.prefixSumArray[i + 1] = nums[i] + this.prefixSumArray[i];
+    }
+    console.log(this.prefixSumArray)
 };
 
 /** 
@@ -11,12 +16,7 @@ var NumArray = function(nums) {
  * @return {number}
  */
 NumArray.prototype.sumRange = function(left, right) {
-    let sum = 0;
-    for(let i = left; i <= right; i++){
-        sum += this.nums[i];
-    }
-
-    return sum;
+   return this.prefixSumArray[right + 1] - this.prefixSumArray[left]; 
 };
 
 /** 
